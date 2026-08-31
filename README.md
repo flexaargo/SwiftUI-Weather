@@ -1,3 +1,5 @@
+
+
 # SwiftUI Weather
 
 This is an app I made in a weekend to learn more about using Combine and SwiftUI. I am pretty unfamiliar with Combine and haven't really used many reactive libraries before, so it was a little tough wrapping my head around how Combine works.
@@ -34,7 +36,7 @@ Eventuall I got it to work and I was so relieved and happy. I really do feel lik
 
 To download and use this project, you must obtain an Open Weather API key from [here](https://openweathermap.org/api).
 
-Once you have a key, navigate to the Support folder in the project and create a property list file named "Secrets.plist."
+Once you have a key, navigate to the Support folder in the project and create a property list file named "Secrets.plist".
 
 Create a key named `openWeatherAPIKey` and assign the key that you obtained to the value.
 
@@ -45,4 +47,3 @@ If you would like to contribute, please do!
 ## License
 
 MIT (c) [Alex Fargo](https://github.com/flexaargo) [(x)](https://twitter.com/flexaargo)
-
